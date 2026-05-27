@@ -1,0 +1,10 @@
+{
+  "name": "quicksheet-ai-costs",
+  "version": "1.0.0",
+  "description": "AI API cost tracker for QuickSheet — monitor token usage, costs, and rate limits for OpenAI, Anthropic, Google, and more on your desktop wallpaper",
+  "author": "cemheren",
+  "prefix": "ai:",
+  "repository": "https://github.com/cemheren/quicksheet-ai-costs",
+  "runtime": "dotnet",
+  "entrypoint": "QuickSheetAiCosts.dll"
+}
